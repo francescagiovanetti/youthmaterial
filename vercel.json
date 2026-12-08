@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "youth-faq.vercel.app" }], "destination": "/faq/index.html" }
+  ]
+}
